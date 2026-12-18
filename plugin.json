@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "overseen",
+  "version": "1.4.0",
+  "description": "Tax and legal filings of a US LLC owned by a non-resident founder: deadlines, free preparation of Form 5472, Form 1065, FBAR and the state annual report, and a verified advisor check from $49. Skill plus the Overseen MCP servers.",
+  "homepage": "https://overseen.app/docs",
+  "repository": "https://github.com/vincpic-alt/overseen-agent"
+}
