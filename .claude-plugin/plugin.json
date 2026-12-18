@@ -1,0 +1,14 @@
+{
+  "name": "overseen",
+  "version": "1.4.0",
+  "description": "Tax and legal filings of a US LLC owned by a non-resident founder: deadlines, free preparation of Form 5472, Form 1065, FBAR and the state annual report, and a verified advisor's check from $49.",
+  "author": { "name": "Overseen", "url": "https://overseen.app" },
+  "homepage": "https://overseen.app/docs",
+  "repository": "https://github.com/vincpic-alt/overseen-agent",
+  "keywords": ["us-llc", "tax", "form-5472", "fbar", "non-resident", "mcp"],
+  "skills": ["./skills/overseen"],
+  "mcpServers": {
+    "overseen": { "type": "http", "url": "https://overseen.app/api/mcp" },
+    "overseen-docs": { "type": "http", "url": "https://overseen.app/api/docs/mcp" }
+  }
+}
